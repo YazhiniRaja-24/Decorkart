@@ -1,0 +1,255 @@
+/* :root {
+  --gold: #c9a75e;
+  --brown: #5b4b3b;
+  --bg-beige: #f7f3ef;
+}
+
+.contact-wrapper {
+  background-color: var(--bg-beige);
+  min-height: 100vh;
+  padding: 60px 10%;
+  text-align: center;
+}
+
+.contact-title {
+  color: var(--brown);
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.contact-subtitle {
+  color: #6d5b4b;
+  margin-bottom: 50px;
+}
+
+.contact-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.contact-box {
+  background: #fff;
+  flex: 1;
+  min-width: 350px;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.contact-box h2 {
+  color: var(--gold);
+  margin-bottom: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  outline: none;
+}
+
+.contact-form button {
+  background-color: var(--gold);
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+  width: 100%;
+  font-size: 1rem;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: var(--brown);
+}
+
+.right-box p {
+  color: #5d5046;
+  margin-bottom: 10px;
+} */
+
+/* Wrapper + Elegant Luxury Gradient Background */
+.contact-wrapper {
+  font-family: 'Poppins', sans-serif;
+  padding: 80px 20px;
+  text-align: center;
+  /* Soft pastel beige + cream gradient */
+  background: linear-gradient(135deg, #fdf6f0, #f9f0e3, #fdf6f0, #f9f0e3);
+  background-size: 400% 400%;
+  animation: gradientShift 20s ease infinite;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Floating decorative icons */
+.contact-wrapper::before {
+  content: "🪴🛋️🕯️";
+  position: absolute;
+  top: 15%;
+  left: 10%;
+  font-size: 2rem;
+  opacity: 0.08;
+  animation: floatIcons 10s infinite;
+}
+
+.contact-wrapper::after {
+  content: "🖼️🪞";
+  position: absolute;
+  bottom: 10%;
+  right: 10%;
+  font-size: 2rem;
+  opacity: 0.08;
+  animation: floatIcons 12s infinite reverse;
+}
+
+/* Titles */
+.contact-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #3a2f25;
+  animation: fadeDown 1s ease forwards;
+}
+
+.contact-subtitle {
+  color: #555;
+  margin-bottom: 50px;
+  animation: fadeUp 1s ease forwards;
+}
+
+/* Container */
+.contact-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  animation: fadeSlideUp 1.2s ease forwards;
+  opacity: 0;
+}
+
+/* Contact Boxes - Glass effect */
+.contact-box {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  border-radius: 16px;
+  padding: 30px;
+  width: 350px;
+  transition: transform 0.3s ease;
+}
+
+.contact-box:hover {
+  transform: translateY(-5px);
+}
+
+.contact-box h2 {
+  margin-bottom: 15px;
+  color: #b38b59;
+}
+
+/* Form styles */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #b38b59;
+  box-shadow: 0 0 8px rgba(179,139,89,0.3);
+}
+
+/* Buttons */
+.contact-form button,
+.faq-section button {
+  position: relative;
+  background: #b38b59;
+  border: none;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  overflow: hidden;
+  transition: background 0.3s, transform 0.3s;
+}
+
+.contact-form button:hover,
+.faq-section button:hover {
+  background: #926f44;
+  transform: scale(1.05);
+}
+
+/* Social Icons */
+.social-icons {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.social-icons a {
+  color: #b38b59;
+  font-size: 1.6rem;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+  color: #926f44;
+}
+
+/* FAQ Section */
+.faq-section {
+  margin-top: 50px;
+  animation: fadeUp 1s ease forwards;
+  opacity: 0;
+}
+
+.faq-section h3 {
+  color: #b38b59;
+  margin-bottom: 10px;
+}
+
+/* Animations */
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes floatIcons {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(60px); }
+  to { opacity: 1; transform: translateY(0); }
+}

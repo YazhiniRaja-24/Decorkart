@@ -1,0 +1,292 @@
+/* ---------------- GLOBAL ---------------- */
+.home {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  background: #f9f6ef;
+  overflow-x: hidden;
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* ---------------- HERO SECTION ---------------- */
+.hero {
+  position: relative;
+  height: 90vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1000px;
+  animation: fadeIn 1.5s ease-out;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(65%);
+  transform: scale(1.1);
+  transition: transform 8s ease-in-out;
+}
+
+.hero:hover .hero-img {
+  transform: scale(1.15);
+}
+
+/* Parallax movement */
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.4), transparent 40%);
+  z-index: 1;
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(1);
+  text-align: center;
+  color: white;
+  z-index: 2;
+  opacity: 0;
+  animation: maskReveal 1.2s ease forwards 0.5s;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.4);
+}
+
+.hero-text p {
+  margin: 15px 0;
+  font-size: 1.2rem;
+}
+
+.hero-text .btn-primary {
+  padding: 12px 24px;
+  background: #b38b59;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: all 0.3s;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.hero-text .btn-primary:hover {
+  background: #926f44;
+  transform: scale(1.05);
+}
+
+/* ---------------- FLOATING DECOR ICONS ---------------- */
+.hero::before {
+  content: "🪞🕯️🪴🛋️";
+  position: absolute;
+  top: 30%;
+  left: 10%;
+  font-size: 2rem;
+  opacity: 0.15;
+  animation: floatIcons 10s infinite linear;
+  z-index: 0;
+}
+
+/* ---------------- CATEGORIES ---------------- */
+.categories {
+  padding: 60px 10%;
+  text-align: center;
+  animation: fadeUp 1s ease-out forwards;
+}
+
+.categories h2 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+}
+
+.category-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+.category-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  text-decoration: none;
+  width: 240px;
+  animation: fadeUp 1s ease forwards;
+  opacity: 0;
+}
+
+.category-card:nth-child(odd) {
+  animation-delay: 0.3s;
+}
+.category-card:nth-child(even) {
+  animation-delay: 0.6s;
+}
+
+.category-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.category-card:hover img {
+  transform: scale(1.08);
+}
+
+.category-card h3 {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  color: white;
+  font-size: 1.2rem;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.6);
+}
+
+/* ---------------- FEATURED PRODUCTS ---------------- */
+.featured {
+  padding: 60px 8%;
+  text-align: center;
+  animation: fadeUp 1.2s ease-out forwards;
+}
+
+.featured h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+}
+
+/* Clean and animated cards */
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  width: 230px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeUp 1s ease forwards;
+  opacity: 0;
+}
+
+.product-card:hover {
+  transform: translateY(-6px) scale(1.03);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.12);
+}
+
+/* ---------------- WHY US ---------------- */
+.why-us {
+  background: #f9f9f9;
+  padding: 60px 10%;
+  text-align: center;
+  animation: fadeUp 1s ease forwards;
+}
+
+.why-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.why-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 250px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.why-card:hover {
+  transform: translateY(-5px);
+}
+
+.why-card h3 {
+  margin-bottom: 10px;
+  color: #b38b59;
+}
+
+/* ---------------- NEWSLETTER ---------------- */
+.newsletter {
+  padding: 70px 10%;
+  text-align: center;
+  background: linear-gradient(-45deg, #2e2e2e, #3e2e1f, #503b2a, #2e2e2e);
+  background-size: 300% 300%;
+  color: white;
+  animation: gradientMove 10s ease infinite;
+}
+
+.newsletter form {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.newsletter input {
+  padding: 12px;
+  width: 300px;
+  border: none;
+  border-radius: 6px;
+}
+
+.newsletter button {
+  padding: 12px 20px;
+  background: #b38b59;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.newsletter button:hover {
+  background: #926f44;
+}
+
+/* ---------------- ANIMATIONS ---------------- */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes maskReveal {
+  0% { clip-path: inset(0 100% 0 0); opacity: 0; }
+  100% { clip-path: inset(0 0 0 0); opacity: 1; }
+}
+
+@keyframes floatIcons {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}

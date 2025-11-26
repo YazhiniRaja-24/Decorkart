@@ -1,0 +1,294 @@
+/* body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at top, #2c1f0d, #000);
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+.lamp-page-wrapper {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+}
+
+.lamp-login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  position: relative;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.lamp-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 1s ease;
+}
+
+.lamp-image {
+  width: 260px;
+  border-radius: 18px;
+  transition: box-shadow 0.8s ease;
+}
+
+.lamp-section.glow .lamp-image {
+  box-shadow: 0 0 45px rgba(255, 204, 102, 0.9);
+}
+
+.rope {
+  width: 2px;
+  height: 70px;
+  background-color: #f1c451;
+  margin-top: -5px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.rope:active {
+  transform: translateY(12px);
+}
+
+.pull-text {
+  color: #f1c451;
+  font-size: 16px;
+  margin-top: 8px;
+  animation: blink 2s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 0.9; }
+  50% { opacity: 0.5; }
+}
+
+.login-section {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 1s ease;
+  pointer-events: none;
+}
+
+.login-section.show {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.login-section h2 {
+  color: #f6d56f;
+  margin-bottom: 15px;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 12px;
+  padding: 25px;
+  width: 270px;
+  box-shadow: 0 0 25px rgba(255, 204, 102, 0.2);
+}
+
+.glass-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.glass-card input {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgba(30, 20, 10, 0.8);
+  color: white;
+}
+
+.glass-card input:focus {
+  outline: 2px solid #f1c451;
+}
+
+.glass-card button {
+  background: linear-gradient(90deg, #f8d66d, #f0a500);
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  color: #111;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.glass-card button:hover {
+  background: linear-gradient(90deg, #ffe68a, #ffb800);
+  transform: scale(1.05);
+}
+
+@media (max-width: 768px) {
+  .lamp-login-container {
+    flex-direction: column;
+    gap: 50px;
+  }
+}
+
+ */
+ body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at top, #0a192f, #001022);
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+
+/* ✅ Center vertically */
+.register-page-wrapper {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+}
+
+.register-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+/* 🔹 Lamp section */
+.lamp-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 1s ease;
+}
+
+.lamp-image {
+  width: 260px;
+  border-radius: 18px;
+  transition: box-shadow 0.8s ease;
+}
+
+.lamp-section.glow .lamp-image {
+  box-shadow: 0 0 45px rgba(80, 200, 255, 0.8);
+}
+
+/* 🪢 Rope */
+.rope {
+  width: 2px;
+  height: 70px;
+  background-color: #4fd3ff;
+  margin-top: -5px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.rope:active {
+  transform: translateY(12px);
+}
+
+/* ✨ Text under rope */
+.pull-text {
+  color: #4fd3ff;
+  font-size: 16px;
+  margin-top: 8px;
+  animation: blink 2s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+/* 💎 Register section (Right Side) */
+.register-section {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 1s ease;
+  pointer-events: none;
+}
+
+.register-section.show {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.register-section h2 {
+  color: #5fe0ff;
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+/* 💠 Glass Card Styling */
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(14px);
+  border-radius: 16px;
+  padding: 25px 30px;
+  box-shadow: 0 0 25px rgba(100, 200, 255, 0.3);
+  width: 280px;
+  text-align: center;
+  border: 1px solid rgba(100, 200, 255, 0.4);
+  animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateX(50px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+/* Inputs + Buttons */
+.glass-card input {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: white;
+  margin-bottom: 10px;
+  width: 100%;
+}
+
+.glass-card input::placeholder {
+  color: #a7caff;
+}
+
+.glass-card input:focus {
+  outline: 2px solid #4fd3ff;
+}
+
+.glass-card button {
+  background: linear-gradient(90deg, #5fe0ff, #0077b6);
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  color: #011627;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  width: 100%;
+}
+
+.glass-card button:hover {
+  background: linear-gradient(90deg, #7ff2ff, #009de0);
+  transform: scale(1.05);
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .register-container {
+    flex-direction: column;
+    gap: 50px;
+  }
+
+  .glass-card {
+    width: 90%;
+  }
+}
+

@@ -1,0 +1,141 @@
+
+
+.about-section {
+  padding: 60px 20px;
+  background: linear-gradient(135deg, #fffaf6, #fdf1e6, #fffaf6);
+  position: relative;
+  overflow: hidden;
+}
+
+.about-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+  justify-content: center;
+  max-width: 1100px;
+  margin: 0 auto;
+  flex-direction: row; /* image left, text right */
+  opacity: 0;
+  transform: translateY(40px);
+  animation: fadeSlideUp 1s ease forwards;
+}
+
+/* Image */
+.about-img {
+  flex: 1;
+  min-width: 320px;
+  opacity: 0;
+  transform: scale(0.95);
+  animation: imageZoom 1s ease forwards 0.3s;
+  animation-fill-mode: forwards;
+}
+
+.about-img img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  object-fit: cover;
+}
+
+/* Text */
+.about-text {
+  flex: 1;
+  min-width: 320px;
+}
+
+.about-text h2 {
+  font-size: 2rem;
+  color: #3c2f2f;
+  margin-bottom: 10px;
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: fadeDown 0.8s ease forwards 0.5s;
+}
+
+.about-text .tagline {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 25px;
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: fadeDown 0.8s ease forwards 0.7s;
+}
+
+.about-text h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #b5733a;
+  opacity: 0;
+  transform: translateY(-20px);
+  animation: fadeDown 0.8s ease forwards;
+}
+
+.about-text p {
+  color: #555;
+  line-height: 1.7;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+.about-list {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+.about-list li {
+  margin-bottom: 8px;
+  font-size: 1rem;
+  opacity: 0;
+  transform: translateX(-20px);
+  animation: fadeRight 0.6s ease forwards;
+}
+
+.about-list li:nth-child(1) { animation-delay: 0.5s; }
+.about-list li:nth-child(2) { animation-delay: 0.7s; }
+.about-list li:nth-child(3) { animation-delay: 0.9s; }
+.about-list li:nth-child(4) { animation-delay: 1.1s; }
+
+/* ----------------- Animations ----------------- */
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(40px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeDown {
+  from { opacity: 0; transform: translateY(-20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeRight {
+  from { opacity: 0; transform: translateX(-20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes imageZoom {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* ----------------- Responsive ----------------- */
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .about-text {
+    order: 2;
+  }
+
+  .about-img {
+    order: 1;
+  }
+}

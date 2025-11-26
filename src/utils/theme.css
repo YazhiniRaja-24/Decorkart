@@ -1,0 +1,16 @@
+:root {
+  --bg-light: #f6f4ee;
+  --bg-header: #d8cfc4;
+  --text-dark: #3c2f25;
+  --accent-brown: #5a4a3b;
+  --accent-gold: #b89b74;
+  --font-primary: 'Poppins', sans-serif;
+  --font-heading: 'Playfair Display', serif;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  font-family: var(--font-primary);
+}

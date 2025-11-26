@@ -1,0 +1,132 @@
+/* 🌿 Wishlist Page */
+.wishlist-page {
+  padding: 40px 20px;
+  background: #f5f0e6; /* Beige background */
+  min-height: 100vh;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ✅ Centered Title */
+.wishlist-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 600;
+  color: #3b3b3b;
+  margin-bottom: 30px;
+}
+
+.empty-text {
+  text-align: center;
+  font-size: 18px;
+  color: #555;
+}
+
+/* ✅ Product Grid */
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  justify-content: center;
+}
+
+/* ✅ Product Card */
+.wishlist-card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.wishlist-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.wishlist-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* ✅ Product Name & Price */
+.wishlist-name {
+  font-size: 18px;
+  color: #222;
+  margin: 12px 0 5px;
+  font-weight: 500;
+}
+
+.price {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+/* ✅ Rating Stars */
+.rating {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.star {
+  color: #f4b400; /* gold */
+  font-size: 16px;
+}
+
+.star.inactive {
+  color: #ccc;
+}
+
+.rating-text {
+  font-size: 14px;
+  color: #555;
+  margin-left: 4px;
+}
+
+/* ✅ Action Buttons */
+.wishlist-actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.btn-cart,
+.btn-remove {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  color: white;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.btn-cart {
+  background: #2ecc71; /* green */
+}
+
+.btn-cart:hover {
+  background: #27ae60;
+  transform: scale(1.05);
+}
+
+.btn-remove {
+  background: #e57373; /* soft red */
+}
+
+.btn-remove:hover {
+  background: #c0392b;
+  transform: scale(1.05);
+}

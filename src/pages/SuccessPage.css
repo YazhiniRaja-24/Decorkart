@@ -1,0 +1,423 @@
+/* 
+.success-page {
+  background: linear-gradient(135deg, #f6f1e8, #f2e9db);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 50px 20px;
+  font-family: "Poppins", sans-serif;
+  color: #2d2d2d;
+}
+
+.success-container {
+  background: #fffaf3;
+  border-radius: 16px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+  padding: 40px 60px;
+  max-width: 720px;
+  width: 100%;
+  text-align: center;
+  border: 1px solid #e4d5b7;
+}
+
+.success-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #3a2e20;
+  margin-bottom: 10px;
+}
+
+.company-info {
+  font-size: 0.95rem;
+  color: #6b5e4a;
+  margin-bottom: 15px;
+}
+
+.divider {
+  border: none;
+  border-top: 1px solid #e0d6c4;
+  margin: 15px 0 25px;
+}
+
+.success-icon {
+  color: #4caf50;
+  font-size: 45px;
+  margin-bottom: 10px;
+}
+
+.success-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #2f2f2f;
+  margin-bottom: 5px;
+}
+
+.success-message {
+  color: #665b4c;
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+.order-info {
+  text-align: left;
+  margin-bottom: 25px;
+}
+
+.order-id {
+  font-size: 0.95rem;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #333;
+}
+
+.status-bar {
+  font-size: 0.9rem;
+  margin-bottom: 25px;
+  color: #8a7965;
+}
+
+.order-summary {
+  text-align: left;
+}
+
+.order-summary h3 {
+  color: #3a2e20;
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.order-table th {
+  background: #f1e3c6;
+  color: #3b3022;
+  font-weight: 600;
+  text-align: left;
+  padding: 10px;
+}
+
+.order-table td {
+  padding: 10px;
+  border-bottom: 1px solid #e6d8bc;
+  color: #433927;
+}
+
+.total-paid {
+  text-align: right;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #2f2617;
+  margin-top: 15px;
+}
+
+.delivery {
+  margin-top: 20px;
+  text-align: left;
+  color: #5a4a36;
+}
+
+.delivery i {
+  color: #c09854;
+  margin-right: 6px;
+}
+
+.footer-note {
+  margin-top: 30px;
+  font-size: 0.9rem;
+  color: #5f4c39;
+  font-style: italic;
+}
+
+.download-btn {
+  background-color: #c9a36b;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 28px;
+  font-size: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  margin-top: 25px;
+}
+
+.download-btn:hover {
+  background-color: #b18952;
+  transform: scale(1.03);
+}
+
+.share-section {
+  margin-top: 25px;
+  color: #6d5a47;
+}
+
+/* Print view fix */
+/* @media print {
+  .download-btn {
+    display: none;
+  }
+  body {
+    background: #fff;
+  }
+} */ */
+
+/* 🌟 Reset basic layout */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+}
+
+/* ✅ Page wrapper */
+.success-wrapper {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #001a33, #001122);
+  display: flex;
+  justify-content: center;
+  align-items: center; /* centers vertically */
+  font-family: "Poppins", sans-serif;
+  padding: 100px 20px 60px; /* adds breathing space under navbar */
+  box-sizing: border-box;
+}
+
+/* 🧾 Success Container */
+.success-container {
+  background-color: #f8f0e5;
+  border-radius: 20px;
+  padding: 40px;
+  width: 90%;
+  max-width: 700px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  color: #2b2b2b;
+  animation: fadeInUp 0.8s ease-in-out;
+}
+
+/* ✨ Fade-in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 🏠 Header */
+.invoice-header h2 {
+  font-size: 1.8rem;
+  color: #2b2b2b;
+  margin-bottom: 5px;
+}
+
+.invoice-header p {
+  font-size: 0.95rem;
+  color: #555;
+  margin: 0;
+}
+
+.invoice-header hr {
+  border: none;
+  border-top: 1px solid #c0a98e;
+  margin: 15px 0 25px;
+}
+
+/* ✅ Tick mark */
+.tick-mark {
+  font-size: 2.5rem;
+  margin: 10px 0;
+}
+
+/* 🎉 Titles */
+.title {
+  color: #2b2b2b;
+  font-size: 1.6rem;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: #5a4638;
+  margin-bottom: 25px;
+}
+
+/* 🧾 Order box */
+.order-box {
+  background-color: #fff6ed;
+  border: 1px solid #d1bfa3;
+  border-radius: 10px;
+  padding: 10px;
+  margin-bottom: 25px;
+  font-size: 0.95rem;
+  text-align: center;
+}
+
+/* 📦 Progress bar */
+.order-progress {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  color: #967d68;
+  margin-bottom: 25px;
+}
+
+.order-progress span.completed {
+  color: #2b2b2b;
+  font-weight: 600;
+}
+
+/* 📋 Order summary */
+.summary-section {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #d3c3af;
+  margin-bottom: 25px;
+}
+
+.summary-section h3 {
+  margin-bottom: 15px;
+  color: #2b2b2b;
+}
+
+.summary-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 15px;
+}
+
+.summary-table th,
+.summary-table td {
+  border-bottom: 1px solid #e2d3c2;
+  padding: 10px;
+  font-size: 0.95rem;
+}
+
+.summary-table th {
+  text-align: center;
+  background-color: #f2e5d5;
+}
+
+.summary-table td {
+  text-align: center;
+}
+
+.total h3 {
+  text-align: right;
+  font-size: 1.1rem;
+  margin-top: 10px;
+  color: #2b2b2b;
+}
+
+/* 🚚 Delivery */
+.delivery-box {
+  background-color: #fff6ef;
+  border-radius: 10px;
+  padding: 10px;
+  border: 1px solid #e1c8a7;
+  margin-top: 15px;
+  font-size: 0.95rem;
+}
+
+.delivery-box h4 {
+  margin-bottom: 5px;
+  color: #2b2b2b;
+}
+
+/* 💬 Message */
+.thank-msg {
+  font-style: italic;
+  color: #5a4638;
+  margin: 20px 0;
+}
+
+/* 🧾 Invoice button */
+.invoice-btn {
+  background-color: #b78c6c;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 500;
+}
+
+.invoice-btn:hover {
+  background-color: #9c7559;
+}
+
+/* 📤 Share section */
+.share-section {
+  margin-top: 20px;
+}
+
+.share-section p {
+  margin-bottom: 10px;
+  color: #4b3a2f;
+}
+
+.social-icons a {
+  font-size: 1.5rem;
+  margin: 0 10px;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+}
+
+/* 🏡 Buttons */
+.button-group {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.home-btn,
+.continue-btn {
+  background-color: #fff;
+  color: #4b3a2f;
+  border: 1px solid #b78c6c;
+  border-radius: 10px;
+  padding: 10px 18px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.home-btn:hover,
+.continue-btn:hover {
+  background-color: #b78c6c;
+  color: white;
+}
+
+/* 🧾 Footer */
+.footer-note {
+  margin-top: 25px;
+  font-size: 0.85rem;
+  color: #6a5a48;
+}
+
+/* ⏳ Loading */
+.loading {
+  text-align: center;
+  font-size: 1.2rem;
+  color: white;
+  margin-top: 50px;
+}

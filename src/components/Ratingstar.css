@@ -1,0 +1,15 @@
+.rating {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.rating svg {
+  color: #f1c40f;
+  width: 18px;
+  height: 18px;
+}
+
+.rating .unfilled {
+  color: #ccc;
+}
