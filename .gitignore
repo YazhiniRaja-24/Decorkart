@@ -21,3 +21,64 @@
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+
+############################
+# Node modules (both root & backend)
+############################
+node_modules/
+backend/node_modules/
+
+############################
+# Environment variables
+############################
+.env
+backend/.env
+
+############################
+# Logs
+############################
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+############################
+# OS / Editor files
+############################
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+############################
+# Build outputs
+############################
+build/
+dist/
+
+############################
+# React specific
+############################
+src/**/*.test.js
+coverage/
+
+############################
+# Optional cache files
+############################
+.cache/
+.eslintcache
+
+############################
+# Temporary files
+############################
+*.tmp
+*.swp
+
+############################
+# Package lock (OPTIONAL)
+############################
+# Uncomment if you don't want lock files
+# package-lock.json
+# backend/package-lock.json
